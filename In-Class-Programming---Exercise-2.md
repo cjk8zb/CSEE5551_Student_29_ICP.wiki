@@ -6,7 +6,9 @@ Create a single page site with Bootstrap and AngularJS to lookup 5 hour weather 
 I used an iterative approach by starting with the provided example, and incrementally adding features.
 
 
-## Screenshots
+## Screenshots & Video
+
+[YouTube Video](https://youtu.be/0n8ZaylGo8w)
 
 ### Initial State
 
